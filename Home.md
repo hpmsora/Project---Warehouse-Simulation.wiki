@@ -1,8 +1,9 @@
 # Warehouse-Simulation
 
-## Version 2.0
+## Version History
+### Version 2.0
 Genetic algorithm training speed up.
 
-## Version 2.1
+### Version 2.1
 Graph GUI added.
 
